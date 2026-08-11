@@ -8,7 +8,7 @@ import "./widget.css"
 import dynamic from "next/dynamic"
 import { Suspense } from "react";
 import { getRPC } from "@/lib/getRPC";
-const SwapWidget = dynamic(async () => (await import("@dex-swap/widgets")).SwapWidget,{
+const SwapWidget = dynamic(async () => (await import("@uniswap/widgets")).SwapWidget,{
 	ssr: true,
 	loading: () => <AiOutlineLoading3Quarters className="animate-spin"/>,
 })
